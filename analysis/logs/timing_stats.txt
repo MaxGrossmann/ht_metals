@@ -1,0 +1,16 @@
+Finshied calculations for 201361 materials
+Total CPU time: 2287973.64 h
+
+Number of sites  Median wall time (min)  Median CPU time (min)  Calculated  Total
+1                7.74                    123.76                 68          68   
+2                11.42                   182.67                 924         925  
+3                19.97                   319.47                 11854       11946
+4                17.42                   278.70                 73403       74184
+5                28.75                   460.01                 28938       29394
+6                28.94                   463.02                 19068       19282
+7                46.10                   737.64                 7905        8454 
+8                46.00                   736.01                 18146       18795
+9                58.69                   966.20                 9287        9762 
+10               57.73                   923.61                 31768       32414
+
+Completed calculations for 201361 out of 205224 materials.

@@ -1,0 +1,17 @@
+Filtering materials from the Alexandria database:
+
+Found 1605527 metals with:
+  1 <= nsites <= 10
+  space group >= 75
+
+Filtered out 947285 non-magnetic metal.
+
+Total number of materials after the composition filter: 861165.
+(For each unique composition, up to 5 most stable structures.)
+
+Found 397568 intermetallics.
+
+Total number of stable intermetallics: 205395
+(Stable intermetallics are defined as materials with e_above_hull < 0.250 eV.)
+Found 171 structures that can reduced through symmetry.
+Total number of stable intermetallics after the symmetry filter: 205224
