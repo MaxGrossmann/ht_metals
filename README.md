@@ -41,11 +41,11 @@ Note that the workflow assumes all Quantum ESPRESSO and SIMPLE binaries have bee
 #### Workflow
 
 ```
-# 1. clone
+# 1. clone the repository
 git clone https://github.com/MaxGrossmann/ht_metals.git
 cd ht_metals
 
-# 2. (optional) create an isolated python environment, i.e., using conda
+# 2. (optional) create an isolated python environment, e.g., using conda
 conda create -n ht_metals python=3.10.13
 conda activate ht_metals
 
