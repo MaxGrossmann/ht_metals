@@ -2,7 +2,7 @@
 
 This repository contains the workflow used to generate an ab initio, high-throughput dataset of over 200,000 dielectric functions and Drude frequencies of intermetallic compounds calculated within the independent-particle approximation.
 The workflow is based on Quantum ESPRESSO and SIMPLE, employing the PBE exchange-correlation functional and SG15 pseudopotentials.
-The resulting dataset was used in the paper [*Broken neural scaling laws in materials science*](https://arxiv.org/).
+The resulting dataset was used in the paper [*Broken neural scaling laws in materials science*](https://arxiv.org/abs/2602.05702).
 
 ---
 
